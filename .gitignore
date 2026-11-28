@@ -1,0 +1,9 @@
+*.beam
+*.ez
+/build
+erl_crash.dump
+
+.provenance
+.provenance-manifest
+.server_logs
+*.zip

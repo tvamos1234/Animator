@@ -1,0 +1,19 @@
+Describe your extension(s) here before implementing them.
+---------------------------------------------------------
+I am now implementing a physics simulation in my animator project. 
+Object detection, object collision, and gravity will all be part of the extension. 
+10 balls will fall from the top of the screen and collide with the animation as it's occuring.
+From there, the balls will bounce off and ricochet based off of thei current trajectories and the surface(the animation) vector of the line they are colliding with
+Each collision will reduce the momentum of each ball accordingly.
+The simulation ends when each ball has come to rest in its respective "rest" location.
+
+
+
+Updated Description(using agent + accounting for new implementations):
+----------------------------------------------------------------------
+Ten balls are released in a row along the top of the frame. Each attempt gives them a new color and a random sideways speed, so the falls are not straight down. Their motion is simulated once, from the start of the clock, and the positions are stored. Reset, pause, speed, and the time slider only move that clock, so scrubbing and playing backward replay the same fall.
+
+Gravity pulls them downward. They bounce off the frame, each other, the pegs, the bin walls, and whatever the drawing has already revealed, keeping most of their speed on each hit. Pegs sit in staggered rows and are left out of the rectangle the current drawing occupies. Along the bottom, fifty slots are worth 1 point on the left through 50 on the right, each a little wider than a ball.
+
+A ball that has slowed inside a slot is held still. The score stays at 0 until the animation has finished and every ball has stopped, then it shows the total for the slots they landed in. The score label is drawn on top of the page, outside the physics, so the balls fall past it.
+
